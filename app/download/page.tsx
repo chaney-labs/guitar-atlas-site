@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { cleanUtmSource, parseStatus } from "@/lib/waitlist";
+import WaitlistForm from "./WaitlistForm";
 
 export const metadata: Metadata = {
   title: "Download",
@@ -6,7 +8,12 @@ export const metadata: Metadata = {
     "Guitar Atlas is launching soon on iPhone, iPad, Mac, and the web. Join the waitlist for a TestFlight invite.",
 };
 
-export default function Download() {
+export default async function Download({
+  searchParams,
+}: {
+  searchParams: Promise<{ [key: string]: string | string[] | undefined }>;
+}) {
+  const query = await searchParams;
   return (
     <section className="mx-auto max-w-3xl px-6 py-24 text-center">
       <p className="font-body text-sm uppercase tracking-[0.25em] text-brand-secondary">
@@ -27,26 +34,10 @@ export default function Download() {
         and we&apos;ll send a TestFlight invite as soon as it&apos;s ready.
       </p>
 
-      <form
-        action="mailto:hello@guitaratlas.app"
-        method="post"
-        encType="text/plain"
-        className="mx-auto mt-12 flex max-w-md flex-col gap-3 sm:flex-row"
-      >
-        <input
-          type="email"
-          name="email"
-          placeholder="you@email.com"
-          required
-          className="flex-1 rounded-full border border-brand-cream/30 bg-brand-dark-2/60 px-5 py-3 font-body text-sm text-brand-cream placeholder:text-brand-cream/40 outline-none transition focus:border-brand-primary focus:ring-2 focus:ring-brand-primary/30"
-        />
-        <button
-          type="submit"
-          className="rounded-full bg-brand-primary px-6 py-3 font-body text-sm font-semibold tracking-wide text-brand-cream shadow-lg shadow-brand-primary/30 transition hover:bg-brand-primary/90"
-        >
-          Join waitlist
-        </button>
-      </form>
+      <WaitlistForm
+        initialStatus={parseStatus(query.waitlist)}
+        utmSource={cleanUtmSource(query.utm_source)}
+      />
 
       <p className="mt-4 text-xs text-brand-cream/45">
         We&apos;ll only email you about Guitar Atlas. No newsletters, no spam.

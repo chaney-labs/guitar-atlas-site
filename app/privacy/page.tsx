@@ -11,7 +11,7 @@ export default function Privacy() {
     <article className="mx-auto max-w-3xl px-6 py-24">
       <header className="border-b border-brand-cream/15 pb-8">
         <p className="font-body text-xs uppercase tracking-[0.2em] text-brand-cream/60">
-          Guitar Atlas · Last updated October 14, 2026
+          Guitar Atlas · Last updated December 27, 2026
         </p>
         <h1 className="mt-3 text-5xl font-semibold leading-tight text-brand-cream">
           Privacy Policy
@@ -28,7 +28,7 @@ export default function Privacy() {
         </Section>
 
         <Section title="Information We Collect">
-          <p>Guitar Atlas may collect the following information when you use the app:</p>
+          <p>Guitar Atlas may collect the following information when you use the app or this website:</p>
           <ul>
             <li>Account information, such as email address and profile details you choose to provide.</li>
             <li>
@@ -54,6 +54,21 @@ export default function Privacy() {
               servers.
             </li>
             <li>App diagnostics and crash data when crash reporting is enabled.</li>
+            <li>
+              If you join the waiting list on this website: the email address
+              you enter, when you entered it, and which page or link you
+              joined from. We keep it so we can email you about Guitar Atlas,
+              such as when your invite is ready, and use it for nothing else.
+              The list is separate from any app account. To be taken off it,
+              email{" "}
+              <a
+                href="mailto:privacy@guitaratlas.app"
+                className="text-brand-primary hover:underline"
+              >
+                privacy@guitaratlas.app
+              </a>
+              .
+            </li>
           </ul>
           <p>
             The tuner uses your microphone to hear the string you are tuning.
@@ -134,7 +149,10 @@ export default function Privacy() {
         <Section title="Third-Party Services">
           <p>Guitar Atlas uses third-party services to operate app features. These may include:</p>
           <ul>
-            <li>Supabase for authentication, database, storage, and Edge Functions.</li>
+            <li>
+              Supabase for authentication, database (including this
+              website&rsquo;s waiting list), storage, and Edge Functions.
+            </li>
             <li>
               Apple and Google, if you sign in with Apple or Google: they confirm
               who you are and share your email address and, if you allow it, your
