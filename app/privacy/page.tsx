@@ -183,9 +183,9 @@ export default function Privacy() {
             <strong>Splitting a song.</strong>{" "}If the app offers to split a
             song and you choose to, the audio file you pick is uploaded to your
             private storage, and our server sends it to MVSEP (mvsep.com), a
-            separate company, which takes the guitar or the bass out of it. The
-            app asks for your agreement before the first split and asks you to
-            confirm each one. The file is sent just as it is, so information
+            separate company, which takes the part you choose, such as the guitar
+            or the bass, out of it. The app asks for your agreement before the
+            first split and asks you to confirm each one. The file is sent just as it is, so information
             stored inside it goes with it. A song bought from iTunes, for
             example, can hold your name and email address. We add nothing that
             names you or your account. We delete our copy of the file when the
@@ -226,9 +226,9 @@ export default function Privacy() {
               splits songs and finds bars.
             </li>
             <li>
-              MVSEP (mvsep.com) for taking the guitar or the bass out of an audio
-              file, only when you ask for it (see Splitting Songs and Finding
-              Bars).
+              MVSEP (mvsep.com) for taking a part, such as the guitar or the bass,
+              out of an audio file, only when you ask for it (see Splitting Songs
+              and Finding Bars).
             </li>
             <li>
               Apple and Google, if you sign in with Apple or Google: they confirm
