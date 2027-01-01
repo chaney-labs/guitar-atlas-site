@@ -70,6 +70,7 @@ export default function Privacy() {
               servers.
             </li>
             <li>App diagnostics and crash data when crash reporting is enabled.</li>
+            <li>Usage statistics: which features of the app are used (see Usage Statistics).</li>
             <li>
               If you join the waiting list on this website: the email address
               you enter, when you entered it, and which page or link you
@@ -102,6 +103,45 @@ export default function Privacy() {
           </p>
         </Section>
 
+        <Section title="Usage Statistics">
+          <p>
+            The web app and the iPhone, iPad and Mac apps may record which
+            features are used, so that we can see what helps people and improve
+            it. These are actions such as opening the app or one of its pages,
+            opening or finishing a lesson, adding a piece, starting or finishing
+            practice, starting a session with the Practice Coach, and using the
+            metronome, the tuner, a loop or the speed trainer. In the pedal
+            steel screens they are actions such as looking up a chord, creating,
+            opening or saving a tab, starting playback, and importing or
+            exporting.
+          </p>
+          <p>
+            Each one is recorded with the time, the platform (web, iPhone or
+            iPad, or Mac), the app version and, where it applies, which page,
+            tool, course or way of adding a piece it was. We never record what
+            you type or name: no titles, searches, notes, chat messages or file
+            names, and not which piece it was.
+          </p>
+          <p>
+            When you are signed in, these statistics are linked to your account.
+            When you are not, a visit gets a random number that is gone when you
+            close the app. Nothing is stored on your device for this, except
+            your choice if you switch them off.
+          </p>
+          <p>
+            Usage statistics are kept for up to 25 months and deleted with your
+            account. They are stored with Supabase (see Third-Party Services),
+            are not shared with anyone else or sold, and are not used for
+            advertising.
+          </p>
+          <p>
+            You can switch them off at any time in your Profile with{" "}
+            <strong>Share usage statistics</strong>, on each device you use.
+            From then on nothing more is recorded there. What was recorded
+            before is kept as described above.
+          </p>
+        </Section>
+
         <Section title="How We Use Information">
           <p>We use this information to:</p>
           <ul>
@@ -113,6 +153,7 @@ export default function Privacy() {
             <li>Generate AI-assisted music theory and practice responses in Atlas Chat.</li>
             <li>Split a song or find its bars when you ask for it.</li>
             <li>Improve app reliability, diagnose crashes, and fix bugs.</li>
+            <li>See which features are used, so that we know what to improve.</li>
             <li>Maintain app security and prevent abuse.</li>
           </ul>
         </Section>
@@ -227,7 +268,8 @@ export default function Privacy() {
           <ul>
             <li>
               Supabase for authentication, database (including this
-              website&rsquo;s waiting list), storage, and Edge Functions.
+              website&rsquo;s waiting list and the usage statistics), storage,
+              and Edge Functions.
             </li>
             <li>
               Vercel for hosting this website, the web app, and the server that
