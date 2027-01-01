@@ -11,7 +11,7 @@ export default function Privacy() {
     <article className="mx-auto max-w-3xl px-6 py-24">
       <header className="border-b border-brand-cream/15 pb-8">
         <p className="font-body text-xs uppercase tracking-[0.2em] text-brand-cream/60">
-          Guitar Atlas · Last updated December 30, 2026
+          Guitar Atlas · Last updated January 1, 2027
         </p>
         <h1 className="mt-3 text-5xl font-semibold leading-tight text-brand-cream">
           Privacy Policy
@@ -35,11 +35,19 @@ export default function Privacy() {
               User-created learning content, such as pieces, notes, saved
               scales, saved chords, saved curriculum content, practice sessions,
               playlists, course progress, and studio-related learning data.
-              This includes what you enter in the Practice Coach: your gigs
-              (name, date, place, rehearsal dates, songs and your notes about
-              them), growth goals, songs you keep ready, practice settings, and
-              your daily plan and practice log. It is saved in your account so
-              that it is the same on every device you sign in on.
+              This includes the lessons you finish and the module tests you
+              pass, with the day and your score, so that they are the same on
+              every device you sign in on. It also includes what you enter in
+              the Practice Coach: your gigs (name, date, place, rehearsal dates,
+              songs and your notes about them), growth goals, songs you keep
+              ready, practice settings, and your daily plan and practice log.
+              It is saved in your account so that it is the same on every device
+              you sign in on.
+            </li>
+            <li>
+              If you join a studio, your teacher can see your songs, saved
+              items, practice and the lessons you finish, for as long as you are
+              in the studio.
             </li>
             <li>Chat content you send to Atlas Chat and contextual learning data needed to answer your music-related questions.</li>
             <li>
